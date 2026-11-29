@@ -1,39 +1,34 @@
-# Agentic Plugins & Skills
+# Skills
 
-A central repository storing agent plugins, rules, and skills for Google Antigravity and Gemini agents.
+A central repository storing agent skills and rules for Google Antigravity and Gemini agents.
 
 ## Repository Structure
 
 ```txt
-agentic-plugins/
+skills/
 ├── .github/
 │   └── workflows/
 │       └── release-skills.yml
-├── plugins/
-│   ├── agentic-software-development-skills/
-│   │   ├── plugin.json
-│   │   ├── README.md
-│   │   ├── rules/
-│   │   │   └── AGENTS.md
-│   │   └── skills/
-│   │       ├── git/
-│   │       ├── python-programming/
-│   │       ├── react-programming/
-│   │       └── relational-databases/
-│   └── general-agentic-skills/
-│       ├── plugin.json
-│       ├── README.md
-│       ├── rules/
-│       │   └── AGENTS.md
-│       └── skills/
-│           ├── issue-diagnosis/
-│           ├── question-answering/
-│           ├── skill-rule-creation/
-│           ├── text-review/
-│           └── using-sources/
-├── skills/
-│   └── system/
-│       └── run-workflow/
-│           └── SKILL.md
+├── general/
+│   ├── answering-questions/
+│   ├── creating-rules/
+│   ├── creating-scripts/
+│   ├── creating-skills/
+│   ├── diagnosing-issues/
+│   ├── reading-texts/
+│   ├── reviewing-text/
+│   └── using-sources/
+├── software-development/
+│   ├── architecting-software/
+│   ├── creating-relational-databases/
+│   ├── migrating-databases/
+│   ├── naming-code/
+│   ├── testing-code/
+│   ├── using-access-modifiers/
+│   ├── using-git/
+│   ├── writing-code/
+│   ├── writing-object-oriented-code/
+│   ├── writing-python/
+│   └── writing-react/
 └── README.md
 ```
