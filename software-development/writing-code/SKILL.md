@@ -36,3 +36,4 @@ Instructions for writing and formatting function bodies, control flow, expressio
 - **Do not use default returns:** Handle every conditional branch with explicit return values rather than relying on fallthrough default returns.
 - **Reuse open source and standard library:** Use existing functionality from standard libraries or open-source packages instead of reimplementing solutions.
 - **Use linting and formatting tools:** Run available workspace linting and formatting tools to validate and format code whenever present.
+- **Do not generate tests:** Omit writing tests unless explicitly requested by the user.
