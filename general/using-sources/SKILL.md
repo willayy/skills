@@ -12,3 +12,5 @@ the internet or from local project files.
 - **Use quotes from sources:** Quote sources verbatim inside blockquotes or code blocks to support arguments and claims.
 - **Paraphrase source material:** Paraphrase source content when appropriate, format paraphrased text in italics, and separate paraphrases with leading and trailing newlines.
 - **Provide explicit citations:** Cite each source only once per paragraph at the end of the paragraph using a markdown link pointing to the canonical web URL or local file path with line numbers.
+- **Indent citations:** Indent citations using `>`.
+- **Format citations:** Format citations as `([thesis name](link), year)`.
