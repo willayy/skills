@@ -24,6 +24,21 @@ Instructions for writing and formatting function bodies, control flow, expressio
                 # Very illegal...
                 ...
     ```
+- **Minimize branching logic:** Prefer linear, straight-line execution using sequential statements and direct expressions instead of conditional branches whenever possible.
+  - Example:
+    ```py
+    # Violation
+    if value < 0:
+        clamped = 0
+    elif value > 100:
+        clamped = 100
+    else:
+        clamped = value
+
+    # Preferred
+    lower_bounded = max(value, 0)
+    clamped = min(lower_bounded, 100)
+    ```
 - **Enforce line limits:** Wrap or split code lines so none exceed 100 characters.
 - **Limit anonymous functions:** Restrict anonymous functions to short maps or predicates that stay within the 100-character line limit.
   - Example:
@@ -31,6 +46,7 @@ Instructions for writing and formatting function bodies, control flow, expressio
     # Violation
     users = map(lambda user: format_profile(user.id, user.attributes) if user.is_active else default_profile(user.id), dataset)
     ```
+- **Prefer basic functional programming functions:** Strive to use the eight basic functional programming functions (`map`, `filter`, `reduce`, `flatMap`, `find`, `every`/`some`, `zip`, and `compose`) or their language equivalents instead of manual loops whenever possible.
 - **Do not generate comments and documentation:** Omit code comments and documentation unless explicitly requested by the user.
 - **Do not use default arguments:** Require callers to pass all arguments explicitly instead of defining default parameter values in function signatures.
 - **Do not use default returns:** Handle every conditional branch with explicit return values rather than relying on fallthrough default returns.
