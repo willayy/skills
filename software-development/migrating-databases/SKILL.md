@@ -1,6 +1,6 @@
 ---
 name: migrating-databases
-description: Instructions for creating, structuring, and managing relational database migrations; use when creating, modifying, or organizing database migration folders and scripts.
+description: Instructions for creating, structuring, and managing relational database migrations; use when creating, modifying, or organizing database migration folders and scripts. Do not use for designing new relational schemas or normalization from scratch; use creating-relational-databases instead.
 ---
 
 # Migrating Databases
