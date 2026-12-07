@@ -22,13 +22,12 @@ skills/
 │   ├── architecting-software/
 │   ├── creating-relational-databases/
 │   ├── migrating-databases/
-│   ├── naming-code/
 │   ├── testing-code/
-│   ├── using-access-modifiers/
 │   ├── using-git/
 │   ├── writing-code/
 │   ├── writing-object-oriented-code/
 │   ├── writing-python/
 │   └── writing-react/
+├── AGENTS.md
 └── README.md
 ```
