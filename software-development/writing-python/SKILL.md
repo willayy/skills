@@ -1,6 +1,6 @@
 ---
 name: writing-python
-description: Instructions for writing computer programs using the Python programming language; use when implementing, refactoring, or reviewing Python code and package APIs.
+description: Instructions for writing computer programs using the Python programming language; use when implementing, refactoring, or reviewing Python code and package APIs. Do not use for non-Python codebases or language-agnostic formatting and naming rules already covered by writing-code.
 ---
 
 # Writing Python
@@ -13,5 +13,3 @@ Instructions for writing computer programs using the Python programming language
 - **Expose package APIs via init:** Expose a package subsystem's public API explicitly through `__init__.py` while keeping internal implementation modules private (PEP8).
 - **Choose pattern matching versus if statements:** Use match/case statements for equality checks against multiple discrete values (PEP634), and reserve if statements for boolean conditional logic.
 - **Avoid try-except blocks:** Do not wrap code in `try-except` statements to catch invalid input; allow scripts and programs to fail and let exceptions propagate directly so issues are surfaced immediately.
-- **Avoid arbitrary default arguments:** Require callers to pass parameters explicitly instead of configuring functions or methods with arbitrary default values.
-- **Avoid writing docstrings:** Do not write or author docstrings for modules, classes, functions, or methods, as only the user writes docstrings.
