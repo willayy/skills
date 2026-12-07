@@ -1,6 +1,6 @@
 ---
 name: reading-texts
-description: Instructions for reading, converting, and caching text from PDFs, images, links, and other sources; use when reading documents, PDFs, images, or web links.
+description: Instructions for reading, converting, and caching text from PDFs, images, links, and other sources; use when reading documents, PDFs, images, or web links. Do not use for proofreading, editing, or reviewing text quality; use reviewing-text instead.
 ---
 
 # Reading Texts
