@@ -1,6 +1,6 @@
 ---
 name: using-git
-description: Instructions for conventional commits, software object scoping, and Git repository operations; use when staging changes, authoring commits, or synchronizing Git repositories.
+description: Instructions for conventional commits, software object scoping, and Git repository operations; use when staging changes, authoring commits, or synchronizing Git repositories. Do not use for writing source code or tests; use writing-code or testing-code instead.
 ---
 
 # Using Git
