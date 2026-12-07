@@ -1,6 +1,6 @@
 ---
 name: creating-rules
-description: Instructions for authoring and formatting AGENTS.md agent rule files; use when designing, creating, or auditing AGENTS.md rule files.
+description: Instructions for authoring and formatting AGENTS.md agent rule files; use when designing, creating, or auditing AGENTS.md rule files. Do not use for authoring agent skills; use creating-skills instead.
 ---
 
 # Creating Rules
