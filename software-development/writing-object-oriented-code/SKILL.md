@@ -1,6 +1,6 @@
 ---
 name: writing-object-oriented-code
-description: Instructions for object-oriented design principles including composition, inheritance, and SOLID boundaries; use when designing or refactoring classes, interfaces, and object hierarchies.
+description: Instructions for object-oriented design principles including composition, inheritance, and SOLID boundaries; use when designing or refactoring classes, interfaces, and object hierarchies. Do not use for module or package layout (use architecting-software instead) or statement-level formatting and naming (use writing-code instead).
 ---
 
 # Writing Object-Oriented Code
@@ -42,6 +42,6 @@ Instructions for designing and structuring object-oriented code. Use this skill 
     # Violation
     city = order.get_customer().get_address().get_city()
     ```
-- **Follow Single Responsibility Principle (SRP):** Restrict reasons for a class or module to change to a single actor, role, or stakeholder group.
+- **Follow Single Responsibility Principle (SRP):** Restrict reasons for a class or interface to change to a single actor, role, or stakeholder group.
 - **Adhere to Interface Segregation Principle (ISP):** Split broad interfaces into focused ones so clients never depend on methods they do not use.
 - **Adhere to Dependency Inversion Principle (DIP):** Depend on abstractions rather than concrete low-level modules across all architecture tiers.
