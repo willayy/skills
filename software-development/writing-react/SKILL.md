@@ -1,6 +1,6 @@
 ---
 name: writing-react
-description: Instructions for writing computer programs using the React JavaScript framework; use when designing, structuring, or implementing React components and UI state.
+description: Instructions for writing computer programs using the React JavaScript framework; use when designing, structuring, or implementing React components and UI state. Do not use for non-React frontends, backend code, or language-agnostic formatting rules covered by writing-code.
 ---
 
 # Writing React
