@@ -1,11 +1,11 @@
 ---
 name: creating-relational-databases
-description: Instructions for designing, altering, and validating relational databases; use when defining database schemas, creating constraints, or normalizing tables.
+description: Instructions for designing and validating relational database schemas; use when defining database tables, relationships, constraints, or normalization. Do not use for creating or organizing database migration folders and scripts; use migrating-databases instead.
 ---
 
 # Creating Relational Databases
 
-Instructions for designing, altering, and validating relational databases. Use this skill when defining database schemas, creating constraints, or normalizing tables.
+Instructions for designing and validating relational database schemas. Use this skill when defining database tables, relationships, constraints, or normalization.
 
 - **Model distinct entities:** Group attributes by the real-world concept they belong to, ensuring attributes in the same table describe the same core entity, share the primary key, and lifecycle together.
 - **Map relationship cardinality:** Isolate relationships systematically by keeping 1:1 entities in the same table, placing foreign keys on the many side for 1:N relations, and creating junction tables for N:M relations.
