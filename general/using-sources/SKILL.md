@@ -1,6 +1,6 @@
 ---
 name: using-sources
-description: Instructions for answering questions using resources and citations from the internet or local project files; use when providing answers that require sources of information from the internet or local project files.
+description: Instructions for citing resources from the internet or local project files in answers; use when providing answers that require external or local source citations. Do not use for general questions that require no source citations; use answering-questions instead.
 ---
 
 # Using Sources
