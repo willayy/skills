@@ -1,6 +1,6 @@
 ---
 name: creating-scripts
-description: Instructions for checking existing scripts and open-source tools before creating scripts, and caching newly created scripts; use when writing a script for a task.
+description: Instructions for checking existing scripts and open-source tools before creating scripts, and caching newly created scripts; use when writing a helper script for a task. Do not use for writing production application code; use writing-code instead.
 ---
 
 # Creating Scripts
