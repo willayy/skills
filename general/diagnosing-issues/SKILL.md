@@ -1,6 +1,6 @@
 ---
 name: diagnosing-issues
-description: Instructions for diagnosing software issues, identifying root causes, and proposing concrete resolutions; use when an error, unexpected failure, bug, or regression is encountered.
+description: Instructions for diagnosing software issues, identifying root causes, and proposing concrete resolutions; use when an error, unexpected failure, bug, or regression is encountered. Do not use for routine feature implementation or refactoring unrelated to failures; use writing-code instead.
 ---
 
 # Diagnosing Issues
