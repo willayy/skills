@@ -1,6 +1,6 @@
 ---
 name: reviewing-text
-description: Instructions for reviewing text for logical, stylistic, typographical, semantic, grammatical, and punctuation errors; use when reviewing or proofreading text, documentation, or prose.
+description: Instructions for reviewing text for logical, stylistic, typographical, semantic, grammatical, and punctuation errors; use when reviewing or proofreading text, documentation, or prose. Do not use for extracting or caching text from PDFs, images, or web links; use reading-texts instead.
 ---
 
 # Reviewing Text
