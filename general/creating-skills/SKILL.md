@@ -1,6 +1,6 @@
 ---
 name: creating-skills
-description: Instructions for authoring, structuring, and formatting skills; use when designing, creating, or auditing agent skills. Do not use for authoring AGENTS.md rule files; use creating-rules instead.
+description: Instructions for authoring, structuring, and formatting skills; use when designing, creating, or auditing agent skills. Do not use for authoring AGENTS.md rule files (use creating-rules instead) or installing skills into agent environments (use installing-skills instead).
 ---
 
 # Creating Skills
@@ -85,4 +85,9 @@ Use this skill when designing, creating, or auditing agent skills.
     ```
 - **Keep skills agent-agnostic:** Write instructions so any agent can follow them without hardcoding a specific agent's name, proprietary tools, or harness-specific directory paths outside of examples.
 - **Avoid clashing with harness functionality:** Never write skill instructions that conflict with or duplicate built-in agentic harness functionality, and notify the user if a clash or duplication is detected.
+- **Store skills in the canonical repository:** Always create and update skills inside the user's canonical skills repository as their default location rather than authoring them directly inside an installed agent directory, and then install them using the `installing-skills` skill.
+  - Example:
+    ```txt
+    ~/Documents/Source-Code/skills/
+    ```
 - **Audit skills after every change:** Whenever a skill is added or updated, sweep the affected skill against every rule in this skill—including YAML frontmatter with negative triggers, naming, single-heading formatting, sentence limits, phase-based scoping, agent-agnostic wording, and cross-skill overlap or contradiction—and notify the user of any overlap, contradiction, or harness clash before finishing.
