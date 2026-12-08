@@ -15,6 +15,7 @@ skills/
 │   ├── creating-scripts/
 │   ├── creating-skills/
 │   ├── diagnosing-issues/
+│   ├── editing-texts/
 │   ├── reading-texts/
 │   ├── reviewing-text/
 │   └── using-sources/
