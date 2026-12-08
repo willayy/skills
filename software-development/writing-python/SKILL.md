@@ -13,3 +13,4 @@ Instructions for writing computer programs using the Python programming language
 - **Expose package APIs via init:** Expose a package subsystem's public API explicitly through `__init__.py` while keeping internal implementation modules private (PEP8).
 - **Choose pattern matching versus if statements:** Use match/case statements for equality checks against multiple discrete values (PEP634), and reserve if statements for boolean conditional logic.
 - **Avoid try-except blocks:** Do not wrap code in `try-except` statements to catch invalid input; allow scripts and programs to fail and let exceptions propagate directly so issues are surfaced immediately.
+- **Validate with py_compile, ty, and ruff:** Always run `py_compile` (`python -m py_compile`), `ty`, and `ruff` on modified or newly written Python files whenever writing or editing Python code.
