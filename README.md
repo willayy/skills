@@ -11,13 +11,16 @@ skills/
 │       └── release-skills.yml
 ├── general/
 │   ├── answering-questions/
+│   ├── checking-grammar/
+│   ├── checking-spelling/
 │   ├── creating-rules/
 │   ├── creating-scripts/
 │   ├── creating-skills/
 │   ├── diagnosing-issues/
 │   ├── editing-texts/
+│   ├── installing-skills/
 │   ├── reading-texts/
-│   ├── reviewing-text/
+│   ├── reviewing-content/
 │   └── using-sources/
 ├── software-development/
 │   ├── architecting-software/
