@@ -73,5 +73,5 @@ Instructions for writing and formatting function bodies, naming identifiers, sco
 - **Do not use default arguments:** Require callers to pass all arguments explicitly instead of defining default parameter values in function signatures.
 - **Do not use default returns:** Handle every conditional branch with explicit return values rather than relying on fallthrough default returns.
 - **Reuse open source and standard library:** Use existing functionality from standard libraries or open-source packages instead of reimplementing solutions.
-- **Use linting and formatting tools:** Run available workspace linting and formatting tools to validate and format code whenever present.
+- **Use linting and formatting tools:** Run available workspace linting and formatting tools to validate and format code whenever present, deferring to any language-specific skill that mandates its own validation tools.
 - **Do not generate tests:** Omit writing tests unless explicitly requested by the user.
