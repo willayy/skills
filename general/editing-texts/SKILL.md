@@ -1,6 +1,6 @@
 ---
 name: editing-texts
-description: Instructions for editing existing text, prose, and documentation with minimal targeted changes while preserving flow; use when revising, modifying, or updating existing written text. Do not use for proofreading or reviewing text quality without applying targeted edits (use reviewing-text instead), extracting or caching text from PDFs, images, or links (use reading-texts instead), or modifying source code (use writing-code instead).
+description: Instructions for editing existing text, prose, and documentation with minimal targeted changes while preserving flow; use when revising, modifying, or updating existing written text. Do not use for spelling checks (use checking-spelling instead), grammar checks (use checking-grammar instead), logical, stylistic, or semantic content review (use reviewing-content instead), extracting or caching text from PDFs, images, or links (use reading-texts instead), or modifying source code (use writing-code instead).
 ---
 
 # Editing Texts
