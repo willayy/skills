@@ -13,11 +13,13 @@ skills/
 │   ├── answering-questions/
 │   ├── checking-grammar/
 │   ├── checking-spelling/
+│   ├── creating-latex-repos/
 │   ├── creating-rules/
 │   ├── creating-scripts/
 │   ├── creating-skills/
 │   ├── diagnosing-issues/
 │   ├── editing-texts/
+│   ├── finding-research-papers/
 │   ├── installing-skills/
 │   ├── reading-texts/
 │   ├── reviewing-content/
@@ -26,6 +28,7 @@ skills/
 │   ├── architecting-software/
 │   ├── creating-relational-databases/
 │   ├── migrating-databases/
+│   ├── running-code/
 │   ├── testing-code/
 │   ├── using-git/
 │   ├── writing-code/
