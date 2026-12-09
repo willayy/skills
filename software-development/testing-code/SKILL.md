@@ -1,13 +1,13 @@
 ---
 name: testing-code
-description: Instructions for executing code safely, structuring layered software test suites, writing inline refactor checks, and marking AI-generated tests; use when designing, writing, or running tests. Do not use for writing production implementation code; use writing-code instead.
+description: Instructions for structuring layered software test suites, writing inline refactor checks, and marking AI-generated tests; use when designing or writing tests. Do not use for writing production implementation code (use writing-code instead) or running project code and test commands (use running-code instead).
 ---
 
 # Testing Code
 
-Instructions for requesting execution permission, structuring test suites across six verification layers, verifying refactors with inline checks, and labeling agent-authored tests. Use this skill when designing, writing, or running tests.
+Instructions for structuring test suites across six verification layers, verifying refactors with inline checks, and labeling agent-authored tests. Use this skill when designing or writing tests.
 
-- **Request permission before running code or tests:** Prompt the user for explicit permission before executing any project code being worked on or running tests.
+- **Follow code execution rules when running tests:** Whenever executing tests or inline refactor checks, read and apply the `running-code` skill before running them.
 - **Follow a layered testing workflow:** Design and organize test suites using this sequence:
   1. **Inspect target code:** Identify the language, existing test frameworks, public interfaces, invariants, and external boundaries before writing tests.
   2. **Select applicable layers:** Choose only the verification layers below that match the code's risk profile instead of forcing every layer onto trivial code.
