@@ -21,6 +21,7 @@ jobs:
           fetch-depth: 0
 
       - name: Verify semantic version and release tag
+        id: verify
         run: |
           python3 - << 'EOF'
           import json
@@ -55,7 +56,11 @@ jobs:
               if ref_name != target_tag:
                   sys.exit(f"::error::Pushed tag '{ref_name}' != version.json '{target_tag}'")
           elif curr in tags:
-              sys.exit(f"::error::Release tag '{target_tag}' already exists. Increment version")
+              print(f"Release tag '{target_tag}' already exists. Skipping release.")
+              if gh_out := os.environ.get("GITHUB_OUTPUT"):
+                  with open(gh_out, "a", encoding="utf-8") as f:
+                      f.write("should_release=false\n")
+              sys.exit(0)
 
           prev = sorted(v for v in tags if v != curr)
           if prev:
@@ -71,9 +76,14 @@ jobs:
           if gh_env := os.environ.get("GITHUB_ENV"):
               with open(gh_env, "a", encoding="utf-8") as f:
                   f.write(f"RELEASE_TAG={target_tag}\n")
+
+          if gh_out := os.environ.get("GITHUB_OUTPUT"):
+              with open(gh_out, "a", encoding="utf-8") as f:
+                  f.write("should_release=true\n")
           EOF
 
       - name: Package skills
+        if: steps.verify.outputs.should_release == 'true'
         run: |
           mkdir -p dist
           for skill_dir in general/*/ software-development/*/; do
@@ -86,6 +96,7 @@ jobs:
           done
 
       - name: Create Release
+        if: steps.verify.outputs.should_release == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
